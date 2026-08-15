@@ -1,0 +1,16 @@
+{
+  "profile_created": {
+    "id": "profile_created",
+    "name": "Welcome Email",
+    "subject": "Your Profile Was Created!",
+    "html_body": "<p>{{ greeting }}, {{ user }}</p><p>Congratulations, your profile was created!</p>",
+    "created_at": "2025-11-21T10:00:00"
+  },
+  "profile_updated": {
+    "id": "profile_updated",
+    "name": "Update Email",
+    "subject": "Your Profile Was Updated!",
+    "html_body": "<p>{{ greeting }}, {{ user }}</p><p>Congratulations, your profile was updated!</p>",
+    "created_at": "2025-11-21T10:00:00"
+  }
+}
